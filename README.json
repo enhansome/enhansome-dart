@@ -16,7 +16,7 @@
             "language": "Dart",
             "license": "MIT",
             "last_commit": "2026-11-28T01:10:26Z",
-            "open_issues": 106,
+            "open_issues": 104,
             "owner": "dart-frog-dev",
             "repo": "dart_frog",
             "stars": 2273,
@@ -222,11 +222,11 @@
             "id": 107833072,
             "language": "Dart",
             "license": "MIT",
-            "last_commit": "2026-11-28T14:12:09Z",
-            "open_issues": 94,
+            "last_commit": "2026-11-29T11:41:17Z",
+            "open_issues": 91,
             "owner": "flame-engine",
             "repo": "flame",
-            "stars": 10824,
+            "stars": 10828,
             "topics": [
               "dart",
               "flame",
@@ -864,7 +864,7 @@
             "open_issues": 114,
             "owner": "getsentry",
             "repo": "sentry-dart",
-            "stars": 877,
+            "stars": 878,
             "topics": [
               "crash-reporting",
               "dart",
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:28:53.942Z",
+    "last_updated": "2026-11-29T14:30:47.166Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Dart frameworks, libraries, and software",
