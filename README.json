@@ -222,8 +222,8 @@
             "id": 107833072,
             "language": "Dart",
             "license": "MIT",
-            "last_commit": "2026-11-29T11:41:17Z",
-            "open_issues": 91,
+            "last_commit": "2026-11-30T17:18:56Z",
+            "open_issues": 97,
             "owner": "flame-engine",
             "repo": "flame",
             "stars": 10828,
@@ -375,7 +375,7 @@
             "open_issues": 105,
             "owner": "felangel",
             "repo": "mason",
-            "stars": 1135,
+            "stars": 1136,
             "topics": [
               "bricks",
               "cli",
@@ -512,7 +512,7 @@
             "open_issues": 58,
             "owner": "google",
             "repo": "quiver-dart",
-            "stars": 1063,
+            "stars": 1062,
             "topics": []
           },
           "first_seen": "2026-08-28T17:41:09.349Z"
@@ -860,8 +860,8 @@
             "id": 98913726,
             "language": "Dart",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:22:28Z",
-            "open_issues": 114,
+            "last_commit": "2026-11-30T16:41:09Z",
+            "open_issues": 115,
             "owner": "getsentry",
             "repo": "sentry-dart",
             "stars": 878,
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:30:47.166Z",
+    "last_updated": "2026-11-30T17:22:31.895Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Dart frameworks, libraries, and software",
